@@ -1,5 +1,11 @@
 # Watched (_former Jellyfin – Watched by Everyone_)
 
+> [!IMPORTANT]
+> **This project is superseded by [Divanarr](https://github.com/gioxx/divanarr).** Divanarr merges watched-by-all and trakt-multi-scrobbler into one app: what your household watched on Jellyfin, Plex and Tracearr, in one place, with optional scrobbling to Trakt. New features land only there.
+>
+> **Moving over:** nothing needs importing. Run Divanarr (`ghcr.io/gioxx/divanarr` or `gfsolone/divanarr`) with the same Jellyfin URL and API key (plus Plex or Tracearr if you use them); it reads everything from your servers on its first refresh. See the [Divanarr README](https://github.com/gioxx/divanarr#readme).
+
+
 Web dashboard for Jellyfin to see what’s been watched and what is watched by **all** selected users. It runs as a FastAPI app that serves the static UI.
 
 [![](https://img.shields.io/github/issues/gioxx/watched-by-all.svg)](https://github.com/gioxx/watched-by-all/issues)
